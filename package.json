@@ -1,0 +1,10 @@
+{
+  "name": "ao-cubo3-redirect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static redirect site for resultados3.com.br with UTM parameters.",
+  "scripts": {
+    "build": "echo \"No build step required\"",
+    "start": "echo \"Static site ready\""
+  }
+}
